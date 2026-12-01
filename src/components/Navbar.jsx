@@ -24,7 +24,7 @@ function Navbar() {
 
           
           
-              <Link className="navbar-brand p-0 m-0" to="#">
+              <Link className="navbar-brand p-0 m-0" to="/">
             <img src="/assets/logo.png" alt="logo" className="img-fluid" style={{ maxHeight: '40px' }} />
           </Link>
 
@@ -56,6 +56,13 @@ function Navbar() {
               <i class="ri-search-line position-absolute translate-middle top-50"></i>
               <input type="text" className="form-control" />
             </div>
+          </div>
+
+          <div className="navbar-login">
+            <Link to='/loginpage'>
+            <i class="ri-user-fill fs-3"></i>
+            
+            </Link>
           </div>
 
       
